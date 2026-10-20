@@ -1,11 +1,12 @@
-# Web release 1.0.6+9
+# Web release 1.0.7+10
 
 The embedded app in `public/app/` is built from `modern_language` commit
-`d3b3f8d9b55953efb4a999300e1d4148b6d0086a`.
+`e68ef5b65aa27a8220627b782f685869cafc1f9f`.
 
 It includes all application updates through 20 October 2026, including the
 desktop spacing fixes, multiple-class student views, payment children and
-dictation updates.
+dictation updates. The home menu uses two columns with the teacher menu on its
+own row, and the white-to-turquoise background extends across the full screen.
 
 Build from the Flutter repository:
 
@@ -19,7 +20,7 @@ caching does not hide new deployments.
 
 After pulling `main` on the hosting server, run its normal install/build/deploy
 process and restart the Node application if required by the hosting panel.
-Check `/app/version.json`: it should report version `1.0.6`, build number `9`.
+Check `/app/version.json`: it should report version `1.0.7`, build number `10`.
 
 ## Database changes
 
