@@ -1,9 +1,9 @@
-# Web release 1.0.8+12
+# Web release 1.0.8+13
 
 The embedded app in `public/app/` is built from `modern_language` commit
-`76fa1445e930f16348dea96dafdba1d7f6a4d4a3`.
+`283c14c3f215b6ec242e5c113efdd877a0b8c166`.
 
-This release adds the headteacher-only student progress Excel export.
+The headteacher Excel export includes averages by grading field, whole-number percentages, and rounded feedback boxes.
 It also includes the
 desktop spacing fixes, multiple-class student views, payment children and
 dictation updates. The home menu uses two columns with the teacher menu on its
@@ -14,7 +14,7 @@ Proficiency, with numeric group ordering within each level (JA2 before JA10).
 Build from the Flutter repository:
 
 ```sh
-flutter build web --release --base-href /app/ --pwa-strategy none --build-number 12
+flutter build web --release --base-href /app/ --pwa-strategy none --build-number 13
 ```
 
 Copy `build/web/` into this repository's `public/app/`, preserving `.htaccess`.
@@ -23,7 +23,7 @@ caching does not hide new deployments.
 
 After pulling `main` on the hosting server, run its normal install/build/deploy
 process and restart the Node application if required by the hosting panel.
-Check `/app/version.json`: it should report version `1.0.8`, build number `12`.
+Check `/app/version.json`: it should report version `1.0.8`, build number `13`.
 
 ## Database changes
 
@@ -33,6 +33,7 @@ The Flutter repository includes these migrations for existing installations:
 - `supabase/migrations/202610120001_cascade_parent_deletion.sql`
 - `supabase/migrations/202610200001_explicit_data_api_grants.sql`
 - `supabase/migrations/202612040001_headteacher_student_progress_export.sql`
+- `supabase/migrations/202612110001_student_progress_field_averages.sql`
 
 Apply them separately if they have not already been applied. See
 `docs/parent_deletion_el.md` and `docs/data_api_grants.md` in that repository.
