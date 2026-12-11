@@ -1,9 +1,9 @@
-# Web release 1.0.8+13
+# Web release 1.0.8+14
 
 The embedded app in `public/app/` is built from `modern_language` commit
-`283c14c3f215b6ec242e5c113efdd877a0b8c166`.
+`017361850f459c278391213b22862af189dd6d7a`.
 
-The headteacher Excel export includes averages by grading field, whole-number percentages, and rounded feedback boxes.
+The headteacher Excel export includes averages by grading field, whole-number percentages, and rounded feedback boxes. The worksheet uses a larger logo, pastel colors, and black table borders.
 It also includes the
 desktop spacing fixes, multiple-class student views, payment children and
 dictation updates. The home menu uses two columns with the teacher menu on its
@@ -14,7 +14,7 @@ Proficiency, with numeric group ordering within each level (JA2 before JA10).
 Build from the Flutter repository:
 
 ```sh
-flutter build web --release --base-href /app/ --pwa-strategy none --build-number 13
+flutter build web --release --base-href /app/ --pwa-strategy none --build-number 14
 ```
 
 Copy `build/web/` into this repository's `public/app/`, preserving `.htaccess`.
@@ -23,7 +23,7 @@ caching does not hide new deployments.
 
 After pulling `main` on the hosting server, run its normal install/build/deploy
 process and restart the Node application if required by the hosting panel.
-Check `/app/version.json`: it should report version `1.0.8`, build number `13`.
+Check `/app/version.json`: it should report version `1.0.8`, build number `14`.
 
 ## Database changes
 
